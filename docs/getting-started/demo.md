@@ -16,7 +16,7 @@ Now follow the steps below to deploy your first smart contract using the k8s bui
 Download the sample Kubernetes test network (fabric-samples isn't tagged so we'll use a known good commit).
 
 ```shell
-export FABRIC_SAMPLES_COMMIT=80a29f44af3af6006003e77d3f90321ce4c29009
+export FABRIC_SAMPLES_COMMIT=5789681b4f4d24e58fa40f19a69f5496892374b6
 curl -sSL "https://github.com/hyperledger/fabric-samples/archive/${FABRIC_SAMPLES_COMMIT}.tar.gz" | \
   tar -xzf - --strip-components=1 \
     fabric-samples-${FABRIC_SAMPLES_COMMIT}/test-network-k8s
@@ -28,7 +28,7 @@ Set the following environment variables to enable the k8s builder and define whi
 
 ```shell
 export TEST_NETWORK_CHAINCODE_BUILDER="k8s"
-export TEST_NETWORK_K8S_CHAINCODE_BUILDER_VERSION="0.15.2"
+export TEST_NETWORK_K8S_CHAINCODE_BUILDER_VERSION="0.15.3"
 ```
 
 ## Download chaincode samples
